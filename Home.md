@@ -2,7 +2,7 @@
 
 This wiki is a complement to the Readmes in this repo.
 
-Please read the main [Readme](https://github.com/grisp/grisp_alloy).
+If you didn`t, pleas read first the main [Readme](https://github.com/grisp/grisp_alloy).
 
 ### Platform specific Readmes
 - [GRiSP2](https://github.com/grisp/grisp_alloy/blob/main/system_grisp2/README.md)
