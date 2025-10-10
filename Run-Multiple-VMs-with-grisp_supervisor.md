@@ -41,7 +41,7 @@ This will create a firmware that will run `grisp_supervisor` with `hello_grisp` 
 The firmware filesystem will also have the `/etc/grisp_supervisor.config` file in place, thanks to the overlay path we provided.
 This allows grisp_supervisor use such information to start the BEAM releases.
 
-Note that in our you will have 3 BEAM processes locally connected via Erlang Distribution protocol:
+Note that with our example you will have 3 BEAM processes locally connected via Erlang Distribution protocol:
 
 - 1 VM with grisp_supervisor
 - 1 VM with hello_grisp
