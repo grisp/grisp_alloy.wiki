@@ -1,6 +1,10 @@
 # Multiple VM support
 
-## Ship multiple projects
+We are currently using [erlinit](https://github.com/nerves-project/erlinit) to boot Erlang and Elixir reelases on the target system.
+
+Sadly, erlinit does not support running multiple releases. At the moment `grisp_alloy` can build and deploy multiple releases, but can only setup one to boot at system startup. To work around this limitation we designed [grisp_supervisor](https://github.com/grisp/grisp_supervisor), a simple Erlang app that can do this magic for us.
+
+## How to ship multiple projects
 
 When building the firmware as described in [build-firmware-update](https://github.com/grisp/grisp_alloy?tab=readme-ov-file#build-firmware-update) it is possible to list multiple projects.
 If you previoulsly built multiple projects, you can include all of them in the firmware build.
