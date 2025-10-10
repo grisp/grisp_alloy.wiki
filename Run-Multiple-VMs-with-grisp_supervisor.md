@@ -24,7 +24,7 @@ Since we are using `grisp_alloy`, we can easely provide such file without having
 
 In the `sample/overlay` directory, you can find an example that allows you to test the grisp_supervisor.
 
-This file: [grisp_supervisor.config](https://github.com/grisp/grisp_alloy/blob/main/samples/overlay/etc/grisp_supervisor.config) contains some basic config to run the `hello_grisp` and `hello_elixir` smaple applications by running 2 VMs in parallel.
+This file: [grisp_supervisor.config](https://github.com/grisp/grisp_alloy/blob/main/samples/overlay/etc/grisp_supervisor.config) contains some basic config to run the `hello_grisp` and `hello_elixir` sample applications by running 2 VMs in parallel.
 
 ### Testing with sample projects
 
