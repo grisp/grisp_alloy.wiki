@@ -37,7 +37,7 @@ This file: [grisp_supervisor.config](https://github.com/grisp/grisp_alloy/blob/m
     ./build-project.sh grisp2 ./path/to/grisp_supervisor
     ./build-firmware.sh grisp2 -n test -o samples/overlay grisp_supervisor hello_grisp hello_elixir
 
-This will create a firmware that will run `grisp_supervisor` and with `hello_grisp` and `hello_elixir` installed on the side.
+This will create a firmware that will run `grisp_supervisor` with `hello_grisp` and `hello_elixir` installed on the side.
 The firmware filesystem will also have the `/etc/grisp_supervisor.config` file in place, thanks to the overlay path we provided.
 This allows grisp_supervisor use such information to start the BEAM releases.
 
