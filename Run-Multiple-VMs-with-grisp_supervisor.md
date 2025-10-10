@@ -55,7 +55,13 @@ grisp_supervisor supports various settings, please consult the [grisp_supervisor
 When opening a console to the device, you will land into the Erlang shell of `grisp_supervisor`.
 From here, the simplest way to can interact with the child VMs is via RPC calls. 
 
-    rpc:call(Node, Module, Function, Args).
+    (grisp_supervisor@kmx8mm-00000000)> nodes().
+    ['hello_grisp@kmx8mm-00000000',
+     'hello_elixir@kmx8mm-00000000']
+
+    (grisp_supervisor@kmx8mm-00000000)> rpc:call('hello_elixir@kmx8mm-00000000', 'Elixir.IO', puts, ["ciao"]).
+    ciao
+    ok
 
 Keep in mind that all standard output of the child VMs will be printed in the grisp_supervisor shell. This happens because all processes in the child VMs will inherit the group_leader of grisp_supervisor.
 
