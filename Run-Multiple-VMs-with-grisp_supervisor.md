@@ -41,13 +41,24 @@ This will create a firmware that will run `grisp_supervisor` and with `hello_gri
 The firmware filesystem will also have the `/etc/grisp_supervisor.config` file in place, thanks to the overlay path we provided.
 This allows grisp_supervisor use such information to start the BEAM releases.
 
-In this case you will have 3 BEAM processes locally connected via Erlang Distribution protocol:
+Note that in our you will have 3 BEAM processes locally connected via Erlang Distribution protocol:
 
 - 1 VM with grisp_supervisor
 - 1 VM with hello_grisp
 - 1 VM with hello_elixir
 
 grisp_supervisor supports various settings, please consult the [grisp_supervisor Readme](https://github.com/grisp/grisp_supervisor) to learn all the available options.
+
+
+## Things to consider for development
+
+When opening a console to the device, you will land into the Erlang shell of `grisp_supervisor`.
+From here, the simplest way to can interact with the child VMs is via RPC calls. 
+
+    rpc:call(Node, Module, Function, Args).
+
+Keep in mind that all standard output of the child VMs will be printed in the grisp_supervisor shell. This happens because all processes in the child VMs will inherit the group_leader of grisp_supervisor.
+
 
 
 
