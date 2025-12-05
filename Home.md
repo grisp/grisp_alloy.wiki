@@ -7,6 +7,7 @@ If you didn`t, pleas read first the main [Readme](https://github.com/grisp/grisp
 
 ## Guides:
 - [[Run Multiple VMs with grisp_supervisor]]
+- [[Customize-core-isolation-for-critical-RT-applications]]
 
 ## Platform specific Readmes
 - [GRiSP2](https://github.com/grisp/grisp_alloy/blob/main/system_grisp2/README.md)
