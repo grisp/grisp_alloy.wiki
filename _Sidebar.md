@@ -1,7 +1,8 @@
 🏠 [[Home Wiki|Home]]
 
 ## Guides
-- ✨*New!* [[Run-Multiple-VMs-with-grisp_supervisor]]
+- [[Run-Multiple-VMs-with-grisp_supervisor]]
+- [[Customize-core-isolation-for-critical-RT-applications]]
 
 
 ### Platform specific Readmes
