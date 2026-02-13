@@ -1,20 +1,30 @@
-# Welcome to the grisp_alloy wiki!
+# GRiSP Alloy Wiki
 
-This wiki is a complement to the Readmes in this repo.
+This wiki complements the in-repo documentation and focuses on practical build,
+deploy, and runtime workflows.
 
-If you didn`t, pleas read first the main [Readme](https://github.com/grisp/grisp_alloy).
+Start with the main repository README:
+- [GRiSP Alloy README](https://github.com/grisp/grisp_alloy)
 
+## GRiSP Alloy (Linux RT / Buildroot)
 
-## Guides:
-- [[Run Multiple VMs with grisp_supervisor]]
+- [[Overview-and-Architecture]]
+- [[Getting-Started]]
+- [[Build-Pipeline]]
+- [[Disk-Images-and-Deployment]]
+- [[Troubleshooting]]
+
+## Build and Deploy by Target
+
+- [[Build-and-Deploy-GRiSP2]]
+- [[Build-and-Deploy-Kontron-ALBL-iMX8MM]]
+
+## Target Operations
+
+- [[GRiSP2-Debugging]]
+- [[Kontron-Operations-and-Updates]]
+
+## Advanced Use Cases
+
+- [[Run-Multiple-VMs-with-grisp_supervisor]]
 - [[Customize-core-isolation-for-critical-RT-applications]]
-
-## Platform specific Readmes
-- [GRiSP2](https://github.com/grisp/grisp_alloy/blob/main/system_grisp2/README.md)
-- [kontron albl imx8mm](https://github.com/grisp/grisp_alloy/blob/main/system_kontron-albl-imx8mm/README.md)
-
-
-
-
-
-
